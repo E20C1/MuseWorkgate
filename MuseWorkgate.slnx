@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Transport/Transport.csproj" />
+  <Project Path="Desktop/Desktop.csproj" />
+  <Project Path="ReviewClient/ReviewClient.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
